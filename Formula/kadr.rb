@@ -1,8 +1,8 @@
 class Kadr < Formula
-  desc "Inspect video files and save exact frames from them"
+  desc "Inspect, render and take exact frames from video, also as an MCP server"
   homepage "https://github.com/SteliyanH/kadr-cli"
-  url "https://github.com/SteliyanH/kadr-cli/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "d95376a7e69eed11c0c2a32a0ca914113a4a5f08e19e05a9b12e84c4ba4016c9"
+  url "https://github.com/SteliyanH/kadr-cli/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "ef61ca62b75bd44118988f32339c236ea812e95e66dcdcd37cb6076cfe8e966b"
   license "Apache-2.0"
   head "https://github.com/SteliyanH/kadr-cli.git", branch: "main"
 
@@ -19,5 +19,8 @@ class Kadr < Formula
 
     (testpath/"notes.txt").write "not a video"
     assert_match "notes.txt", shell_output("#{bin}/kadr inspect notes.txt 2>&1", 1)
+
+    initialize = '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-06-18"}}'
+    assert_match '"protocolVersion":"2025-06-18"', pipe_output("#{bin}/kadr mcp", "#{initialize}\n")
   end
 end

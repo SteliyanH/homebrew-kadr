@@ -14,7 +14,7 @@ formulae from it; the second line does that.
 
 | Formula | What it installs |
 |---|---|
-| `kadr` | [kadr-cli](https://github.com/SteliyanH/kadr-cli): `kadr inspect` shows a video's on-screen size, rotation, measured frame rate, colour and HDR; `kadr render` exports a video from a project file or a kadr-persistence document; `kadr thumb` saves the exact frame at a time |
+| `kadr` | [kadr-cli](https://github.com/SteliyanH/kadr-cli): `kadr inspect` shows a video's on-screen size, rotation, measured frame rate, colour and HDR; `kadr render` exports a video from a project file or a kadr-persistence document; `kadr thumb` saves the exact frame at a time; `kadr mcp` serves all three to AI agents as an MCP server |
 
 The formula builds from source, so it needs macOS 14 and Xcode 26 or later.
 
