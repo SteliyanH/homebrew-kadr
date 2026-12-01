@@ -1,8 +1,8 @@
 class Kadr < Formula
   desc "Inspect video files and save exact frames from them"
   homepage "https://github.com/SteliyanH/kadr-cli"
-  url "https://github.com/SteliyanH/kadr-cli/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "f2954e03dbc50518c5ea9ddc7dae2eee76e4af7d7e070ff78dadd3bb8dc68bc2"
+  url "https://github.com/SteliyanH/kadr-cli/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "d95376a7e69eed11c0c2a32a0ca914113a4a5f08e19e05a9b12e84c4ba4016c9"
   license "Apache-2.0"
   head "https://github.com/SteliyanH/kadr-cli.git", branch: "main"
 
