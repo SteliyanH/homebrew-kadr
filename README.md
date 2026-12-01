@@ -4,8 +4,13 @@
 project.
 
 ```sh
-brew install steliyanh/kadr/kadr
+brew tap steliyanh/kadr
+brew trust --tap steliyanh/kadr
+brew install kadr
 ```
+
+Homebrew asks you to trust a tap that isn't one of its own before it loads
+formulae from it; the second line does that.
 
 | Formula | What it installs |
 |---|---|
