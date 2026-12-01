@@ -1,0 +1,24 @@
+name: Test
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  # Installs every formula from this checkout, the way a user's
+  # `brew install steliyanh/kadr/<name>` would, then runs its test block.
+  test:
+    runs-on: macos-15
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: latest-stable
+      - name: Tap this checkout
+        run: brew tap steliyanh/kadr "$GITHUB_WORKSPACE"
+      - name: Audit
+        run: brew audit --strict steliyanh/kadr/kadr
+      - name: Install from source
+        run: brew install --build-from-source steliyanh/kadr/kadr
+      - name: Test
+        run: brew test steliyanh/kadr/kadr

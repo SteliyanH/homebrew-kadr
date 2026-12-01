@@ -1,0 +1,18 @@
+# homebrew-kadr
+
+[Homebrew](https://brew.sh) formulae for the [kadr](https://github.com/SteliyanH/kadr)
+project.
+
+```sh
+brew install steliyanh/kadr/kadr
+```
+
+| Formula | What it installs |
+|---|---|
+| `kadr` | [kadr-cli](https://github.com/SteliyanH/kadr-cli): `kadr inspect` shows a video's on-screen size, rotation, measured frame rate, colour and HDR; `kadr thumb` saves the exact frame at a time |
+
+The formula builds from source, so it needs macOS 14 and Xcode 26 or later.
+
+Issues with the tool itself belong on
+[kadr-cli](https://github.com/SteliyanH/kadr-cli/issues); issues with installing
+it belong here.
