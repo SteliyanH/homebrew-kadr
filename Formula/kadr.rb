@@ -1,8 +1,8 @@
 class Kadr < Formula
   desc "Inspect, render and take exact frames from video, also as an MCP server"
   homepage "https://github.com/SteliyanH/kadr-cli"
-  url "https://github.com/SteliyanH/kadr-cli/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "ef61ca62b75bd44118988f32339c236ea812e95e66dcdcd37cb6076cfe8e966b"
+  url "https://github.com/SteliyanH/kadr-cli/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 "e8ae56bdfdd7bd6adeb5294cef7141b3b3ffeb31f8ae3de91c846267eeb67da5"
   license "Apache-2.0"
   head "https://github.com/SteliyanH/kadr-cli.git", branch: "main"
 
